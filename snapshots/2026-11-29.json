@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 06:06 UTC",
-  "generated_at_iso": "2026-11-29T06:06:49Z",
+  "generated_at": "2026-11-29 06:11 UTC",
+  "generated_at_iso": "2026-11-29T06:11:17Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -98,20 +98,20 @@
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=UPST&forms=4"
     },
     {
-      "symbol": "ETN",
-      "roles": "Officer, Director",
-      "conviction_score": 94.0,
-      "insider_count": 4,
-      "detected_at": "2026-11-29",
-      "edgar_url": "https://www.sec.gov/edgar/search/#/q=ETN&forms=4"
-    },
-    {
       "symbol": "FUN",
       "roles": "Officer",
       "conviction_score": 94.0,
       "insider_count": 4,
       "detected_at": "2026-11-29",
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=FUN&forms=4"
+    },
+    {
+      "symbol": "ETN",
+      "roles": "Officer, Director",
+      "conviction_score": 94.0,
+      "insider_count": 4,
+      "detected_at": "2026-11-29",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=ETN&forms=4"
     }
   ],
   "polymarket_markets": [
