@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 06:11 UTC",
-  "generated_at_iso": "2026-11-29T06:11:17Z",
+  "generated_at": "2026-11-29 21:40 UTC",
+  "generated_at_iso": "2026-11-29T21:40:04Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -9,12 +9,12 @@
     "x": "https://x.com/Calibrated80"
   },
   "coverage_counts": {
-    "tracked_predictions": 943,
+    "tracked_predictions": 975,
     "tracked_analysts": 86,
-    "scored_channels": 35,
-    "macro_dossiers": 443,
-    "prediction_markets": 162,
-    "stock_dossiers": 865
+    "scored_channels": 104,
+    "macro_dossiers": 455,
+    "prediction_markets": 143,
+    "stock_dossiers": 875
   },
   "gauges": [
     {
@@ -41,7 +41,7 @@
       "status": "Elevated",
       "tone": "red",
       "metric_badge": "Cap/M2: 3.54x \u00b7 6 Active Clusters",
-      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -6.7% off highs), while executives filed cluster buys in SHOP, PAL, LPTH.",
+      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -6.7% off highs), while executives filed cluster buys in PAL, SHOP, LPTH.",
       "source": "SEC EDGAR Form 4 / FRED"
     },
     {
@@ -58,21 +58,13 @@
       "name": "Bitcoin Cycle Temperature",
       "status": "Cold",
       "tone": "green",
-      "metric_badge": "Cycle Risk: 1.84/10 \u00b7 Spot: $59,508",
-      "summary": "Cycle score is 1.84/10 at $59,508 (Extreme Fear, F&G 11/100) with recent-buyer cost basis near $72,722.",
+      "metric_badge": "Cycle Risk: 1.85/10 \u00b7 Spot: $60,021",
+      "summary": "Cycle score is 1.85/10 at $60,021 (Extreme Fear, F&G 11/100) with recent-buyer cost basis near $72,722.",
       "source": "On-Chain Cost & Public Spot Flows",
-      "etf_flow_5d_usd": -2578299296.0
+      "etf_flow_5d_usd": -1983233173.0
     }
   ],
   "sec_insiders": [
-    {
-      "symbol": "SHOP",
-      "roles": "Director of Issuer",
-      "conviction_score": 96.0,
-      "insider_count": 8,
-      "detected_at": "2026-11-29",
-      "edgar_url": "https://www.sec.gov/edgar/search/#/q=SHOP&forms=4"
-    },
     {
       "symbol": "PAL",
       "roles": "Director",
@@ -82,20 +74,20 @@
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=PAL&forms=4"
     },
     {
+      "symbol": "SHOP",
+      "roles": "Director of Issuer",
+      "conviction_score": 96.0,
+      "insider_count": 8,
+      "detected_at": "2026-11-29",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=SHOP&forms=4"
+    },
+    {
       "symbol": "LPTH",
       "roles": "Chief Executive Officer",
       "conviction_score": 94.0,
       "insider_count": 4,
       "detected_at": "2026-11-29",
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=LPTH&forms=4"
-    },
-    {
-      "symbol": "UPST",
-      "roles": "Chief Executive Officer",
-      "conviction_score": 94.0,
-      "insider_count": 4,
-      "detected_at": "2026-11-29",
-      "edgar_url": "https://www.sec.gov/edgar/search/#/q=UPST&forms=4"
     },
     {
       "symbol": "FUN",
@@ -112,15 +104,23 @@
       "insider_count": 4,
       "detected_at": "2026-11-29",
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=ETN&forms=4"
+    },
+    {
+      "symbol": "UPST",
+      "roles": "Chief Executive Officer",
+      "conviction_score": 94.0,
+      "insider_count": 4,
+      "detected_at": "2026-11-29",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=UPST&forms=4"
     }
   ],
   "polymarket_markets": [
     {
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "category": "FED",
-      "yes_pct": 3.7,
-      "delta_24h_pts": 0.1,
-      "volume_usd_m": 18.37,
+      "yes_pct": 3.6,
+      "delta_24h_pts": 0.0,
+      "volume_usd_m": 18.51,
       "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635"
     },
     {
@@ -128,40 +128,40 @@
       "category": "FED",
       "yes_pct": 94.5,
       "delta_24h_pts": 1.0,
-      "volume_usd_m": 14.32,
+      "volume_usd_m": 14.43,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636"
     },
     {
       "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "category": "FED",
       "yes_pct": 1.8,
-      "delta_24h_pts": -0.4,
-      "volume_usd_m": 12.34,
+      "delta_24h_pts": -0.3,
+      "volume_usd_m": 12.51,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637"
     },
     {
       "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 13.4,
-      "delta_24h_pts": 0.1,
-      "volume_usd_m": 11.36,
+      "yes_pct": 12.7,
+      "delta_24h_pts": -0.6,
+      "volume_usd_m": 11.44,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573"
+    },
+    {
+      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 57.5,
+      "delta_24h_pts": 5.0,
+      "volume_usd_m": 9.97,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516"
     },
     {
       "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 31.8,
-      "delta_24h_pts": 1.7,
-      "volume_usd_m": 7.49,
+      "yes_pct": 30.9,
+      "delta_24h_pts": 0.8,
+      "volume_usd_m": 7.59,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111"
-    },
-    {
-      "question": "Will Bitcoin dip to $55,000 in November?",
-      "category": "CRYPTO",
-      "yes_pct": 10.3,
-      "delta_24h_pts": -2.7,
-      "volume_usd_m": 1.57,
-      "url": "https://polymarket.com/market/will-bitcoin-dip-to-55k-in-november-2026"
     }
   ],
   "receipts_summary": {
@@ -169,7 +169,7 @@
     "correct": 89,
     "partial": 42,
     "incorrect": 121,
-    "pending": 672,
+    "pending": 704,
     "weighted_accuracy_pct": 43.7
   },
   "analyst_leaderboard": [
@@ -179,6 +179,20 @@
       "resolved_calls": 84,
       "correct_calls": 31,
       "accuracy_pct": 46.4
+    },
+    {
+      "channel": "@Paul Barron Network",
+      "slug": "Paul Barron Network",
+      "resolved_calls": 50,
+      "correct_calls": 1,
+      "accuracy_pct": 8.0
+    },
+    {
+      "channel": "@Gareth Soloway Pro Trader",
+      "slug": "Gareth Soloway Pro Trader",
+      "resolved_calls": 47,
+      "correct_calls": 0,
+      "accuracy_pct": 0.0
     },
     {
       "channel": "@paulbarron",
@@ -195,53 +209,39 @@
       "accuracy_pct": 24.4
     },
     {
-      "channel": "@coinbureau",
-      "slug": "coinbureau",
-      "resolved_calls": 14,
-      "correct_calls": 2,
+      "channel": "@Into the Cryptoverse / Benjamin Cowen",
+      "slug": "Into the Cryptoverse / Benjamin Cowen",
+      "resolved_calls": 22,
+      "correct_calls": 0,
+      "accuracy_pct": 0.0
+    },
+    {
+      "channel": "@Gareth Soloway",
+      "slug": "Gareth Soloway",
+      "resolved_calls": 20,
+      "correct_calls": 1,
       "accuracy_pct": 25.0
     },
     {
-      "channel": "@everythingmoney",
-      "slug": "everythingmoney",
-      "resolved_calls": 13,
-      "correct_calls": 5,
-      "accuracy_pct": 38.5
-    },
-    {
-      "channel": "@42macro",
-      "slug": "42macro",
-      "resolved_calls": 12,
-      "correct_calls": 4,
-      "accuracy_pct": 33.3
-    },
-    {
-      "channel": "@david-lin",
-      "slug": "david-lin",
-      "resolved_calls": 8,
-      "correct_calls": 6,
-      "accuracy_pct": 75.0
-    },
-    {
-      "channel": "@josephhogue",
-      "slug": "josephhogue",
-      "resolved_calls": 7,
-      "correct_calls": 3,
-      "accuracy_pct": 42.9
-    },
-    {
-      "channel": "@cryptocrewuniversity",
-      "slug": "cryptocrewuniversity",
-      "resolved_calls": 7,
+      "channel": "@Benjamin Cowen",
+      "slug": "Benjamin Cowen",
+      "resolved_calls": 19,
       "correct_calls": 0,
-      "accuracy_pct": 28.6
+      "accuracy_pct": 0.0
     },
     {
-      "channel": "@dividendtalks",
-      "slug": "dividendtalks",
-      "resolved_calls": 5,
-      "correct_calls": 5,
-      "accuracy_pct": 100.0
+      "channel": "@Financial Education (Jeremy)",
+      "slug": "Financial Education (Jeremy)",
+      "resolved_calls": 16,
+      "correct_calls": 0,
+      "accuracy_pct": 0.0
+    },
+    {
+      "channel": "@Everything Money",
+      "slug": "Everything Money",
+      "resolved_calls": 15,
+      "correct_calls": 0,
+      "accuracy_pct": 0.0
     }
   ],
   "raw_metrics": {
@@ -257,8 +257,8 @@
     "treasury_2y_pct": 4.61,
     "treasury_10y_pct": 4.85,
     "yield_curve_10y3m_pct": 0.59,
-    "btc_price_usd": 59508.0,
-    "btc_cycle_risk_10": 1.84,
+    "btc_price_usd": 60021.0,
+    "btc_cycle_risk_10": 1.85,
     "btc_fear_greed": 11,
     "btc_sth_cost_basis_usd": 72722.03
   }
