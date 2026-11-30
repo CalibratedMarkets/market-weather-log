@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-11-29 21:40 UTC",
-  "generated_at_iso": "2026-11-29T21:40:04Z",
+  "generated_at": "2026-11-29 22:08 UTC",
+  "generated_at_iso": "2026-11-29T22:08:03Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
     "domain": "calibrated.markets",
     "youtube": "https://www.youtube.com/@CalibratedMarkets",
-    "x": "https://x.com/Calibrated80"
+    "x": "https://x.com/Calibrated80",
+    "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
     "tracked_predictions": 975,
     "tracked_analysts": 86,
     "scored_channels": 104,
     "macro_dossiers": 455,
-    "prediction_markets": 143,
+    "prediction_markets": 147,
     "stock_dossiers": 875
   },
   "gauges": [
@@ -41,7 +42,7 @@
       "status": "Elevated",
       "tone": "red",
       "metric_badge": "Cap/M2: 3.54x \u00b7 6 Active Clusters",
-      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -6.7% off highs), while executives filed cluster buys in PAL, SHOP, LPTH.",
+      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -6.7% off highs), while executives filed cluster buys in SHOP, PAL, LPTH.",
       "source": "SEC EDGAR Form 4 / FRED"
     },
     {
@@ -66,20 +67,20 @@
   ],
   "sec_insiders": [
     {
-      "symbol": "PAL",
-      "roles": "Director",
-      "conviction_score": 96.0,
-      "insider_count": 6,
-      "detected_at": "2026-11-29",
-      "edgar_url": "https://www.sec.gov/edgar/search/#/q=PAL&forms=4"
-    },
-    {
       "symbol": "SHOP",
       "roles": "Director of Issuer",
       "conviction_score": 96.0,
       "insider_count": 8,
       "detected_at": "2026-11-29",
       "edgar_url": "https://www.sec.gov/edgar/search/#/q=SHOP&forms=4"
+    },
+    {
+      "symbol": "PAL",
+      "roles": "Director",
+      "conviction_score": 96.0,
+      "insider_count": 6,
+      "detected_at": "2026-11-29",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=PAL&forms=4"
     },
     {
       "symbol": "LPTH",
@@ -118,8 +119,8 @@
     {
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "category": "FED",
-      "yes_pct": 3.6,
-      "delta_24h_pts": 0.0,
+      "yes_pct": 3.7,
+      "delta_24h_pts": 0.1,
       "volume_usd_m": 18.51,
       "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635"
     },
@@ -134,16 +135,16 @@
     {
       "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "category": "FED",
-      "yes_pct": 1.8,
-      "delta_24h_pts": -0.3,
+      "yes_pct": 1.7,
+      "delta_24h_pts": -0.5,
       "volume_usd_m": 12.51,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637"
     },
     {
       "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 12.7,
-      "delta_24h_pts": -0.6,
+      "yes_pct": 14.3,
+      "delta_24h_pts": 1.1,
       "volume_usd_m": 11.44,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573"
     },
@@ -159,7 +160,7 @@
       "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
       "category": "CRYPTO",
       "yes_pct": 30.9,
-      "delta_24h_pts": 0.8,
+      "delta_24h_pts": 0.9,
       "volume_usd_m": 7.59,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111"
     }
