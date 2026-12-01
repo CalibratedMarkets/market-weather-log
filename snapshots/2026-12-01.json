@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-01 21:40 UTC",
+  "generated_at_iso": "2026-12-01T21:40:03Z",
+  "brand": {
+    "name": "Calibrated Markets",
+    "tagline": "Probabilities, not predictions.",
+    "domain": "calibrated.markets",
+    "youtube": "https://www.youtube.com/@CalibratedMarkets",
+    "x": "https://x.com/Calibrated80",
+    "instagram": "https://www.instagram.com/calibratemarkets/"
+  },
+  "coverage_counts": {
+    "tracked_predictions": 1036,
+    "tracked_analysts": 86,
+    "scored_channels": 35,
+    "macro_dossiers": 479,
+    "prediction_markets": 183,
+    "stock_dossiers": 896
+  },
+  "gauges": [
+    {
+      "id": "money_flow",
+      "name": "Money Flow (US & Global Liquidity)",
+      "status": "Flowing",
+      "tone": "green",
+      "metric_badge": "US Net Liq: $5.81T (+2.9% YoY)",
+      "summary": "US Net Liquidity is $5.81T (+2.9% YoY) while M2 money supply grows +6.5% YoY.",
+      "source": "FRED Balance Sheet / M2"
+    },
+    {
+      "id": "recession_risk",
+      "name": "US Recession Risk",
+      "status": "Calm",
+      "tone": "green",
+      "metric_badge": "Sahm: 0.00% \u00b7 HY Spread: 3.60%",
+      "summary": "Sahm Rule is 0.00% (safe threshold below 0.50%) and High-Yield credit spreads are tight at 3.60%.",
+      "source": "FRED Sahm Rule / ICE BofA HY"
+    },
+    {
+      "id": "equities_insiders",
+      "name": "US Equities & SEC Form 4 Insiders",
+      "status": "Elevated",
+      "tone": "red",
+      "metric_badge": "Cap/M2: 3.54x \u00b7 6 Active Clusters",
+      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -5.3% off highs), while executives filed cluster buys in SHOP, PAL, ETN.",
+      "source": "SEC EDGAR Form 4 / FRED"
+    },
+    {
+      "id": "borrowing_rates",
+      "name": "Borrowing Costs & Rates",
+      "status": "Steady",
+      "tone": "amber",
+      "metric_badge": "2Y Yield: 4.69% \u00b7 10Y: 4.94%",
+      "summary": "2-Year Treasury holds at 4.69% (10Y at 4.94%), keeping rates elevated while high-yield cash still pays.",
+      "source": "US Treasury Constant Maturity"
+    },
+    {
+      "id": "bitcoin_temp",
+      "name": "Bitcoin Cycle Temperature",
+      "status": "Cold",
+      "tone": "green",
+      "metric_badge": "Cycle Risk: 1.80/10 \u00b7 Spot: $60,466",
+      "summary": "Cycle score is 1.80/10 at $60,466 (Extreme Fear, F&G 12/100) with recent-buyer cost basis near $72,380.",
+      "source": "On-Chain Cost & Public Spot Flows",
+      "etf_flow_5d_usd": -2320349553.0
+    }
+  ],
+  "sec_insiders": [
+    {
+      "symbol": "SHOP",
+      "roles": "Director of Issuer",
+      "conviction_score": 96.0,
+      "insider_count": 8,
+      "detected_at": "2026-12-01",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=SHOP&forms=4"
+    },
+    {
+      "symbol": "PAL",
+      "roles": "Director",
+      "conviction_score": 96.0,
+      "insider_count": 6,
+      "detected_at": "2026-12-01",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=PAL&forms=4"
+    },
+    {
+      "symbol": "ETN",
+      "roles": "Officer, Director",
+      "conviction_score": 96.0,
+      "insider_count": 5,
+      "detected_at": "2026-12-01",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=ETN&forms=4"
+    },
+    {
+      "symbol": "AG",
+      "roles": "Issuer",
+      "conviction_score": 96.0,
+      "insider_count": 5,
+      "detected_at": "2026-11-30",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=AG&forms=4"
+    },
+    {
+      "symbol": "LPTH",
+      "roles": "Chief Executive Officer",
+      "conviction_score": 94.0,
+      "insider_count": 4,
+      "detected_at": "2026-12-01",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=LPTH&forms=4"
+    },
+    {
+      "symbol": "FUN",
+      "roles": "Officer",
+      "conviction_score": 94.0,
+      "insider_count": 4,
+      "detected_at": "2026-12-01",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=FUN&forms=4"
+    }
+  ],
+  "polymarket_markets": [
+    {
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "category": "FED",
+      "yes_pct": 1.1,
+      "delta_24h_pts": -2.8,
+      "volume_usd_m": 21.29,
+      "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "category": "FED",
+      "yes_pct": 93.7,
+      "delta_24h_pts": -0.9,
+      "volume_usd_m": 18.04,
+      "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "category": "FED",
+      "yes_pct": 5.0,
+      "delta_24h_pts": 3.2,
+      "volume_usd_m": 16.08,
+      "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637"
+    },
+    {
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 9.2,
+      "delta_24h_pts": -4.2,
+      "volume_usd_m": 11.75,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573"
+    },
+    {
+      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 50.5,
+      "delta_24h_pts": -8.5,
+      "volume_usd_m": 10.28,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516"
+    },
+    {
+      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 25.1,
+      "delta_24h_pts": -5.4,
+      "volume_usd_m": 9.36,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111"
+    }
+  ],
+  "receipts_summary": {
+    "total_resolved": 263,
+    "correct": 97,
+    "partial": 42,
+    "incorrect": 124,
+    "pending": 754,
+    "weighted_accuracy_pct": 44.9
+  },
+  "analyst_leaderboard": [
+    {
+      "channel": "@verifiedinvesting",
+      "slug": "verifiedinvesting",
+      "resolved_calls": 90,
+      "correct_calls": 35,
+      "accuracy_pct": 47.8
+    },
+    {
+      "channel": "@intothecryptoverse",
+      "slug": "intothecryptoverse",
+      "resolved_calls": 44,
+      "correct_calls": 10,
+      "accuracy_pct": 29.5
+    },
+    {
+      "channel": "@paulbarron",
+      "slug": "paulbarron",
+      "resolved_calls": 41,
+      "correct_calls": 19,
+      "accuracy_pct": 54.9
+    },
+    {
+      "channel": "@coinbureau",
+      "slug": "coinbureau",
+      "resolved_calls": 14,
+      "correct_calls": 2,
+      "accuracy_pct": 25.0
+    },
+    {
+      "channel": "@everythingmoney",
+      "slug": "everythingmoney",
+      "resolved_calls": 13,
+      "correct_calls": 5,
+      "accuracy_pct": 38.5
+    },
+    {
+      "channel": "@42macro",
+      "slug": "42macro",
+      "resolved_calls": 13,
+      "correct_calls": 5,
+      "accuracy_pct": 38.5
+    },
+    {
+      "channel": "@david-lin",
+      "slug": "david-lin",
+      "resolved_calls": 8,
+      "correct_calls": 6,
+      "accuracy_pct": 75.0
+    },
+    {
+      "channel": "@josephhogue",
+      "slug": "josephhogue",
+      "resolved_calls": 7,
+      "correct_calls": 3,
+      "accuracy_pct": 42.9
+    },
+    {
+      "channel": "@cryptocrewuniversity",
+      "slug": "cryptocrewuniversity",
+      "resolved_calls": 7,
+      "correct_calls": 0,
+      "accuracy_pct": 28.6
+    },
+    {
+      "channel": "@dividendtalks",
+      "slug": "dividendtalks",
+      "resolved_calls": 5,
+      "correct_calls": 5,
+      "accuracy_pct": 100.0
+    }
+  ],
+  "raw_metrics": {
+    "us_net_liquidity_t": 5.8082,
+    "us_net_liquidity_yoy_pct": 2.86,
+    "global_net_liquidity_t": 24.9369,
+    "global_net_liquidity_yoy_pct": -2.02,
+    "m2_growth_yoy_pct": 6.47,
+    "sahm_rule_pct": 0.0,
+    "hy_spread_pct": 3.6,
+    "equity_cap_to_m2": 3.536,
+    "spx_drawdown_pct": -5.3,
+    "treasury_2y_pct": 4.69,
+    "treasury_10y_pct": 4.94,
+    "yield_curve_10y3m_pct": 0.61,
+    "btc_price_usd": 60466.0,
+    "btc_cycle_risk_10": 1.8,
+    "btc_fear_greed": 12,
+    "btc_sth_cost_basis_usd": 72380.48
+  }
+}
