@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-12-10 21:40 UTC",
+  "generated_at_iso": "2026-12-10T21:40:05Z",
+  "brand": {
+    "name": "Calibrated Markets",
+    "tagline": "Probabilities, not predictions.",
+    "domain": "calibrated.markets",
+    "youtube": "https://www.youtube.com/@CalibratedMarkets",
+    "x": "https://x.com/Calibrated80",
+    "instagram": "https://www.instagram.com/calibratemarkets/"
+  },
+  "coverage_counts": {
+    "tracked_predictions": 1302,
+    "tracked_analysts": 87,
+    "scored_channels": 37,
+    "macro_dossiers": 609,
+    "prediction_markets": 158,
+    "stock_dossiers": 977
+  },
+  "gauges": [
+    {
+      "id": "money_flow",
+      "name": "Money Flow (US & Global Liquidity)",
+      "status": "Slowing",
+      "tone": "amber",
+      "metric_badge": "US Net Liq: $5.79T (+2.5%) \u00b7 Global: $24.84T (-2.9%)",
+      "summary": "US Net Liquidity is $5.79T (+2.5% YoY) with M2 at +6.5% YoY, while Global CB Liquidity contracts at $24.84T (-2.9% YoY).",
+      "source": "FRED / BIS / TradingEconomics"
+    },
+    {
+      "id": "recession_risk",
+      "name": "US Recession Risk",
+      "status": "Calm",
+      "tone": "green",
+      "metric_badge": "Sahm: 0.00% \u00b7 HY Spread: 3.65%",
+      "summary": "Sahm Rule is 0.00% (safe threshold below 0.50%) and High-Yield credit spreads are tight at 3.65%.",
+      "source": "FRED Sahm Rule / ICE BofA HY"
+    },
+    {
+      "id": "equities_insiders",
+      "name": "US Equities & SEC Form 4 Insiders",
+      "status": "Elevated",
+      "tone": "red",
+      "metric_badge": "Cap/M2: 3.54x \u00b7 1 Active Clusters",
+      "summary": "Total US equity cap-to-M2 sits elevated at 3.54x (S&P -9.9% off highs), while executives filed cluster buys in BA.",
+      "source": "SEC EDGAR Form 4 / FRED"
+    },
+    {
+      "id": "borrowing_rates",
+      "name": "Borrowing Costs & Rates",
+      "status": "Tightening",
+      "tone": "red",
+      "metric_badge": "2Y Yield: 4.83% \u00b7 10Y: 5.01%",
+      "summary": "2-Year Treasury sits restrictive at 4.83% (10Y at 5.01%), keeping borrowing costs elevated.",
+      "source": "US Treasury Constant Maturity"
+    },
+    {
+      "id": "bitcoin_temp",
+      "name": "Bitcoin Cycle Temperature",
+      "status": "Cold",
+      "tone": "green",
+      "metric_badge": "Cycle Risk: 0.94/10 \u00b7 Spot: $47,259",
+      "summary": "Cycle score is 0.94/10 at $47,259 (Extreme Fear, F&G 5/100) with recent-buyer cost basis near $69,749.",
+      "source": "On-Chain Cost & Public Spot Flows",
+      "etf_flow_5d_usd": -589539694.0
+    }
+  ],
+  "sec_insiders": [
+    {
+      "symbol": "BA",
+      "roles": "SEC Form 4 Conviction Buy (Director",
+      "conviction_score": 74.0,
+      "insider_count": 1,
+      "detected_at": "2026-11-17",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=BA&forms=4"
+    }
+  ],
+  "polymarket_markets": [
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 2.1,
+      "delta_24h_pts": -1.0,
+      "volume_usd_m": 21.54,
+      "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026"
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 34.4,
+      "delta_24h_pts": -7.1,
+      "volume_usd_m": 6.82,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
+    },
+    {
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "CRYPTO",
+      "yes_pct": 14.9,
+      "delta_24h_pts": -4.8,
+      "volume_usd_m": 6.62,
+      "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "category": "FED",
+      "yes_pct": 68.5,
+      "delta_24h_pts": 15.0,
+      "volume_usd_m": 3.0,
+      "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "category": "FED",
+      "yes_pct": 29.5,
+      "delta_24h_pts": -15.0,
+      "volume_usd_m": 2.55,
+      "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "category": "FED",
+      "yes_pct": 1.1,
+      "delta_24h_pts": -0.1,
+      "volume_usd_m": 1.44,
+      "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
+    }
+  ],
+  "receipts_summary": {
+    "total_resolved": 289,
+    "correct": 107,
+    "partial": 44,
+    "incorrect": 138,
+    "pending": 994,
+    "weighted_accuracy_pct": 44.6
+  },
+  "analyst_leaderboard": [
+    {
+      "channel": "@verifiedinvesting",
+      "slug": "verifiedinvesting",
+      "resolved_calls": 99,
+      "correct_calls": 40,
+      "accuracy_pct": 48.5
+    },
+    {
+      "channel": "@intothecryptoverse",
+      "slug": "intothecryptoverse",
+      "resolved_calls": 44,
+      "correct_calls": 10,
+      "accuracy_pct": 29.5
+    },
+    {
+      "channel": "@paulbarron",
+      "slug": "paulbarron",
+      "resolved_calls": 41,
+      "correct_calls": 19,
+      "accuracy_pct": 54.9
+    },
+    {
+      "channel": "@42macro",
+      "slug": "42macro",
+      "resolved_calls": 14,
+      "correct_calls": 5,
+      "accuracy_pct": 35.7
+    },
+    {
+      "channel": "@coinbureau",
+      "slug": "coinbureau",
+      "resolved_calls": 14,
+      "correct_calls": 2,
+      "accuracy_pct": 25.0
+    },
+    {
+      "channel": "@everythingmoney",
+      "slug": "everythingmoney",
+      "resolved_calls": 13,
+      "correct_calls": 5,
+      "accuracy_pct": 38.5
+    },
+    {
+      "channel": "@david-lin",
+      "slug": "david-lin",
+      "resolved_calls": 10,
+      "correct_calls": 7,
+      "accuracy_pct": 70.0
+    },
+    {
+      "channel": "@macrovoices",
+      "slug": "macrovoices",
+      "resolved_calls": 9,
+      "correct_calls": 3,
+      "accuracy_pct": 33.3
+    },
+    {
+      "channel": "@josephhogue",
+      "slug": "josephhogue",
+      "resolved_calls": 7,
+      "correct_calls": 3,
+      "accuracy_pct": 42.9
+    },
+    {
+      "channel": "@cryptocrewuniversity",
+      "slug": "cryptocrewuniversity",
+      "resolved_calls": 7,
+      "correct_calls": 0,
+      "accuracy_pct": 28.6
+    }
+  ],
+  "raw_metrics": {
+    "us_net_liquidity_t": 5.7928,
+    "us_net_liquidity_yoy_pct": 2.54,
+    "global_net_liquidity_t": 24.8361,
+    "global_net_liquidity_yoy_pct": -2.93,
+    "m2_growth_yoy_pct": 6.47,
+    "sahm_rule_pct": 0.0,
+    "hy_spread_pct": 3.65,
+    "equity_cap_to_m2": 3.536,
+    "spx_drawdown_pct": -9.88,
+    "treasury_2y_pct": 4.83,
+    "treasury_10y_pct": 5.01,
+    "yield_curve_10y3m_pct": 0.54,
+    "btc_price_usd": 47259.0,
+    "btc_cycle_risk_10": 0.94,
+    "btc_fear_greed": 5,
+    "btc_sth_cost_basis_usd": 69749.34
+  }
+}
