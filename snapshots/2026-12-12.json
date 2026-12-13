@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12 21:40 UTC",
-  "generated_at_iso": "2026-12-12T21:40:04Z",
+  "generated_at": "2026-12-12 22:15 UTC",
+  "generated_at_iso": "2026-12-12T22:15:05Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -10,12 +10,12 @@
     "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
-    "tracked_predictions": 1338,
+    "tracked_predictions": 1342,
     "tracked_analysts": 87,
     "scored_channels": 37,
-    "macro_dossiers": 636,
+    "macro_dossiers": 637,
     "prediction_markets": 165,
-    "stock_dossiers": 986
+    "stock_dossiers": 987
   },
   "gauges": [
     {
@@ -78,8 +78,8 @@
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 25.6,
-      "delta_24h_pts": -10.2,
+      "yes_pct": 25.0,
+      "delta_24h_pts": -10.8,
       "volume_usd_m": 7.03,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
     },
@@ -96,7 +96,7 @@
       "category": "FED",
       "yes_pct": 74.5,
       "delta_24h_pts": 8.0,
-      "volume_usd_m": 3.57,
+      "volume_usd_m": 3.6,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
@@ -104,7 +104,7 @@
       "category": "FED",
       "yes_pct": 23.5,
       "delta_24h_pts": -7.0,
-      "volume_usd_m": 3.01,
+      "volume_usd_m": 3.06,
       "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     },
     {
@@ -112,7 +112,7 @@
       "category": "FED",
       "yes_pct": 1.2,
       "delta_24h_pts": 0.0,
-      "volume_usd_m": 1.84,
+      "volume_usd_m": 1.86,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
     }
   ],
@@ -121,7 +121,7 @@
     "correct": 109,
     "partial": 48,
     "incorrect": 141,
-    "pending": 1021,
+    "pending": 1025,
     "weighted_accuracy_pct": 44.6
   },
   "analyst_leaderboard": [

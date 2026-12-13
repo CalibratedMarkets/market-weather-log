@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12 21:40 UTC",
-  "generated_at_iso": "2026-12-12T21:40:04Z",
+  "generated_at": "2026-12-13 21:40 UTC",
+  "generated_at_iso": "2026-12-13T21:40:04Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -10,12 +10,12 @@
     "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
-    "tracked_predictions": 1338,
+    "tracked_predictions": 1354,
     "tracked_analysts": 87,
     "scored_channels": 37,
-    "macro_dossiers": 636,
-    "prediction_markets": 165,
-    "stock_dossiers": 986
+    "macro_dossiers": 648,
+    "prediction_markets": 170,
+    "stock_dossiers": 990
   },
   "gauges": [
     {
@@ -59,10 +59,10 @@
       "name": "Bitcoin Cycle Temperature",
       "status": "Cold",
       "tone": "green",
-      "metric_badge": "Cycle Risk: 0.91/10 \u00b7 Spot: $47,931",
-      "summary": "Cycle score is 0.91/10 at $47,931 (Extreme Fear, F&G 7/100) with recent-buyer cost basis near $66,969.",
+      "metric_badge": "Cycle Risk: 0.85/10 \u00b7 Spot: $47,916",
+      "summary": "Cycle score is 0.85/10 at $47,916 (Extreme Fear, F&G 7/100) with recent-buyer cost basis near $65,208.",
       "source": "On-Chain Cost & Public Spot Flows",
-      "etf_flow_5d_usd": 97871660.0
+      "etf_flow_5d_usd": 792256101.0
     }
   ],
   "sec_insiders": [],
@@ -70,49 +70,49 @@
     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "category": "CRYPTO",
-      "yes_pct": 1.5,
-      "delta_24h_pts": -0.9,
-      "volume_usd_m": 21.87,
+      "yes_pct": 1.7,
+      "delta_24h_pts": -0.1,
+      "volume_usd_m": 21.94,
       "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026"
     },
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 25.6,
-      "delta_24h_pts": -10.2,
-      "volume_usd_m": 7.03,
+      "yes_pct": 25.9,
+      "delta_24h_pts": -10.8,
+      "volume_usd_m": 7.08,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
     },
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 10.2,
-      "delta_24h_pts": -3.1,
-      "volume_usd_m": 6.9,
+      "yes_pct": 9.6,
+      "delta_24h_pts": -5.0,
+      "volume_usd_m": 7.02,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643"
     },
     {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "category": "FED",
-      "yes_pct": 74.5,
-      "delta_24h_pts": 8.0,
-      "volume_usd_m": 3.57,
+      "yes_pct": 77.5,
+      "delta_24h_pts": 11.0,
+      "volume_usd_m": 3.71,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "category": "FED",
-      "yes_pct": 23.5,
-      "delta_24h_pts": -7.0,
-      "volume_usd_m": 3.01,
+      "yes_pct": 20.5,
+      "delta_24h_pts": -11.0,
+      "volume_usd_m": 3.15,
       "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     },
     {
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "category": "FED",
-      "yes_pct": 1.2,
+      "yes_pct": 1.1,
       "delta_24h_pts": 0.0,
-      "volume_usd_m": 1.84,
+      "volume_usd_m": 1.93,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
     }
   ],
@@ -121,7 +121,7 @@
     "correct": 109,
     "partial": 48,
     "incorrect": 141,
-    "pending": 1021,
+    "pending": 1037,
     "weighted_accuracy_pct": 44.6
   },
   "analyst_leaderboard": [
@@ -199,7 +199,7 @@
   "raw_metrics": {
     "us_net_liquidity_t": 5.9197,
     "us_net_liquidity_yoy_pct": 5.25,
-    "global_net_liquidity_t": 24.886,
+    "global_net_liquidity_t": 24.8868,
     "global_net_liquidity_yoy_pct": -0.54,
     "m2_growth_yoy_pct": 6.47,
     "sahm_rule_pct": 0.0,
@@ -209,9 +209,9 @@
     "treasury_2y_pct": 4.78,
     "treasury_10y_pct": 4.93,
     "yield_curve_10y3m_pct": 0.51,
-    "btc_price_usd": 47931.0,
-    "btc_cycle_risk_10": 0.91,
+    "btc_price_usd": 47916.0,
+    "btc_cycle_risk_10": 0.85,
     "btc_fear_greed": 7,
-    "btc_sth_cost_basis_usd": 66969.24
+    "btc_sth_cost_basis_usd": 65208.47
   }
 }
