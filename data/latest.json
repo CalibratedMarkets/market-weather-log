@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 21:40 UTC",
-  "generated_at_iso": "2026-12-18T21:40:01Z",
+  "generated_at": "2026-12-19 21:40 UTC",
+  "generated_at_iso": "2026-12-19T21:40:05Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -10,21 +10,21 @@
     "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
-    "tracked_predictions": 1467,
-    "tracked_analysts": 87,
+    "tracked_predictions": 1501,
+    "tracked_analysts": 88,
     "scored_channels": 39,
-    "macro_dossiers": 726,
-    "prediction_markets": 195,
-    "stock_dossiers": 1017
+    "macro_dossiers": 737,
+    "prediction_markets": 152,
+    "stock_dossiers": 1018
   },
   "gauges": [
     {
       "id": "money_flow",
       "name": "Money Flow (US & Global Liquidity)",
-      "status": "Slowing",
-      "tone": "amber",
-      "metric_badge": "US Net Liq: $5.81T (+1.4%) \u00b7 Global: $24.79T (-1.6%)",
-      "summary": "US Net Liquidity is $5.81T (+1.4% YoY) with M2 at +6.5% YoY, while Global CB Liquidity contracts at $24.79T (-1.6% YoY).",
+      "status": "Flowing",
+      "tone": "green",
+      "metric_badge": "US Net Liq: $5.81T (+1.4%) \u00b7 Global: $24.79T (+4.2%)",
+      "summary": "US Net Liquidity is $5.81T (+1.4% YoY), M2 grows +6.5% YoY, and Global G5 Liquidity stands at $24.79T (+4.2% YoY).",
       "source": "FRED / BIS / TradingEconomics"
     },
     {
@@ -48,10 +48,10 @@
     {
       "id": "borrowing_rates",
       "name": "Borrowing Costs & Rates",
-      "status": "Steady",
-      "tone": "amber",
-      "metric_badge": "2Y Yield: 4.71% \u00b7 10Y: 4.90%",
-      "summary": "2-Year Treasury holds at 4.71% (10Y at 4.90%), keeping rates elevated while high-yield cash still pays.",
+      "status": "Tightening",
+      "tone": "red",
+      "metric_badge": "2Y Yield: 4.81% \u00b7 10Y: 4.90%",
+      "summary": "2-Year Treasury sits restrictive at 4.81% (10Y at 4.90%), keeping borrowing costs elevated.",
       "source": "US Treasury Constant Maturity"
     },
     {
@@ -59,10 +59,10 @@
       "name": "Bitcoin Cycle Temperature",
       "status": "Cold",
       "tone": "green",
-      "metric_badge": "Cycle Risk: 0.72/10 \u00b7 Spot: $45,019",
-      "summary": "Cycle score is 0.72/10 at $45,019 (Extreme Fear, F&G 10/100) with recent-buyer cost basis near $61,827.",
+      "metric_badge": "Cycle Risk: 0.77/10 \u00b7 Spot: $47,026",
+      "summary": "Cycle score is 0.77/10 at $47,026 (Extreme Fear, F&G 12/100) with recent-buyer cost basis near $61,457.",
       "source": "On-Chain Cost & Public Spot Flows",
-      "etf_flow_5d_usd": -771235759.0
+      "etf_flow_5d_usd": -1231507692.0
     }
   ],
   "sec_insiders": [],
@@ -70,25 +70,25 @@
     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "category": "CRYPTO",
-      "yes_pct": 1.1,
+      "yes_pct": 1.3,
       "delta_24h_pts": -0.4,
-      "volume_usd_m": 22.51,
+      "volume_usd_m": 22.61,
       "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026"
     },
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 32.6,
-      "delta_24h_pts": -12.4,
-      "volume_usd_m": 7.88,
+      "yes_pct": 19.4,
+      "delta_24h_pts": -20.3,
+      "volume_usd_m": 8.0,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
     },
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 8.6,
-      "delta_24h_pts": -8.4,
-      "volume_usd_m": 7.6,
+      "yes_pct": 6.2,
+      "delta_24h_pts": -6.0,
+      "volume_usd_m": 7.73,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643"
     },
     {
@@ -96,33 +96,33 @@
       "category": "FED",
       "yes_pct": 82.5,
       "delta_24h_pts": 4.0,
-      "volume_usd_m": 5.69,
+      "volume_usd_m": 6.11,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "category": "FED",
       "yes_pct": 15.5,
-      "delta_24h_pts": -4.0,
-      "volume_usd_m": 4.73,
+      "delta_24h_pts": -5.0,
+      "volume_usd_m": 4.81,
       "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     },
     {
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "category": "FED",
       "yes_pct": 1.1,
-      "delta_24h_pts": -0.4,
-      "volume_usd_m": 3.06,
+      "delta_24h_pts": -0.1,
+      "volume_usd_m": 3.08,
       "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
     }
   ],
   "receipts_summary": {
-    "total_resolved": 320,
-    "correct": 124,
+    "total_resolved": 324,
+    "correct": 128,
     "partial": 49,
     "incorrect": 147,
-    "pending": 1127,
-    "weighted_accuracy_pct": 46.4
+    "pending": 1157,
+    "weighted_accuracy_pct": 47.1
   },
   "analyst_leaderboard": [
     {
@@ -135,9 +135,9 @@
     {
       "channel": "@intothecryptoverse",
       "slug": "intothecryptoverse",
-      "resolved_calls": 44,
-      "correct_calls": 10,
-      "accuracy_pct": 29.5
+      "resolved_calls": 47,
+      "correct_calls": 13,
+      "accuracy_pct": 34.0
     },
     {
       "channel": "@paulbarron",
@@ -199,19 +199,19 @@
   "raw_metrics": {
     "us_net_liquidity_t": 5.8058,
     "us_net_liquidity_yoy_pct": 1.44,
-    "global_net_liquidity_t": 24.7862,
-    "global_net_liquidity_yoy_pct": -1.58,
+    "global_net_liquidity_t": 24.7861,
+    "global_net_liquidity_yoy_pct": 4.16,
     "m2_growth_yoy_pct": 6.47,
     "sahm_rule_pct": 0.0,
     "hy_spread_pct": 3.71,
     "equity_cap_to_m2": 3.584,
     "spx_drawdown_pct": -6.62,
-    "treasury_2y_pct": 4.71,
+    "treasury_2y_pct": 4.81,
     "treasury_10y_pct": 4.9,
     "yield_curve_10y3m_pct": 0.59,
-    "btc_price_usd": 45019.0,
-    "btc_cycle_risk_10": 0.72,
-    "btc_fear_greed": 10,
-    "btc_sth_cost_basis_usd": 61826.51
+    "btc_price_usd": 47026.0,
+    "btc_cycle_risk_10": 0.77,
+    "btc_fear_greed": 12,
+    "btc_sth_cost_basis_usd": 61457.42
   }
 }
