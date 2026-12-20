@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19 21:40 UTC",
-  "generated_at_iso": "2026-12-19T21:40:05Z",
+  "generated_at": "2026-12-19 22:15 UTC",
+  "generated_at_iso": "2026-12-19T22:15:06Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -14,7 +14,7 @@
     "tracked_analysts": 88,
     "scored_channels": 39,
     "macro_dossiers": 737,
-    "prediction_markets": 152,
+    "prediction_markets": 143,
     "stock_dossiers": 1018
   },
   "gauges": [
@@ -78,16 +78,16 @@
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 19.4,
-      "delta_24h_pts": -20.3,
+      "yes_pct": 20.3,
+      "delta_24h_pts": -19.4,
       "volume_usd_m": 8.0,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
     },
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 6.2,
-      "delta_24h_pts": -6.0,
+      "yes_pct": 5.7,
+      "delta_24h_pts": -6.6,
       "volume_usd_m": 7.73,
       "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643"
     },
