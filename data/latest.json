@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 21:40 UTC",
-  "generated_at_iso": "2026-12-23T21:40:05Z",
+  "generated_at": "2026-12-24 21:40 UTC",
+  "generated_at_iso": "2026-12-24T21:40:04Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -10,21 +10,21 @@
     "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
-    "tracked_predictions": 1553,
+    "tracked_predictions": 1565,
     "tracked_analysts": 89,
     "scored_channels": 39,
-    "macro_dossiers": 800,
-    "prediction_markets": 934,
+    "macro_dossiers": 814,
+    "prediction_markets": 989,
     "stock_dossiers": 1027
   },
   "gauges": [
     {
       "id": "money_flow",
       "name": "Money Flow (US & Global Liquidity)",
-      "status": "Flowing",
-      "tone": "green",
-      "metric_badge": "US Net Liq: $5.83T (+1.6%) \u00b7 Global: $24.81T (-1.5%)",
-      "summary": "US Net Liquidity is $5.83T (+1.6% YoY) while M2 grows +6.4% YoY; Global G5 Liquidity holds near flat at $24.81T (-1.5% YoY).",
+      "status": "Drying Up",
+      "tone": "red",
+      "metric_badge": "US Net Liq: $5.82T (+1.7%) \u00b7 Global: $24.81T (-4.2%)",
+      "summary": "US Net Liquidity is $5.82T (+1.7% YoY) and Global G5 Liquidity sits at $24.81T (-4.2% YoY), creating headwinds for risk assets.",
       "source": "FRED / BIS / TradingEconomics"
     },
     {
@@ -32,8 +32,8 @@
       "name": "US Recession Risk",
       "status": "Calm",
       "tone": "green",
-      "metric_badge": "Sahm: 0.00% \u00b7 HY Spread: 3.57%",
-      "summary": "Sahm Rule is 0.00% (safe threshold below 0.50%) and High-Yield credit spreads are tight at 3.57%.",
+      "metric_badge": "Sahm: 0.00% \u00b7 HY Spread: 3.58%",
+      "summary": "Sahm Rule is 0.00% (safe threshold below 0.50%) and High-Yield credit spreads are tight at 3.58%.",
       "source": "FRED Sahm Rule / ICE BofA HY"
     },
     {
@@ -42,7 +42,7 @@
       "status": "Elevated",
       "tone": "red",
       "metric_badge": "Cap/M2: 3.56x \u00b7 0 Active Clusters",
-      "summary": "Total US equity cap-to-M2 sits elevated at 3.56x (S&P -5.6% off highs), with no new SEC Form 4 insider buying clusters flagged.",
+      "summary": "Total US equity cap-to-M2 sits elevated at 3.56x (S&P -5.0% off highs), with no new SEC Form 4 insider buying clusters flagged.",
       "source": "SEC EDGAR Form 4 / FRED"
     },
     {
@@ -50,8 +50,8 @@
       "name": "Borrowing Costs & Rates",
       "status": "Tightening",
       "tone": "red",
-      "metric_badge": "2Y Yield: 4.86% \u00b7 10Y: 5.02%",
-      "summary": "2-Year Treasury sits restrictive at 4.86% (10Y at 5.02%), keeping borrowing costs elevated.",
+      "metric_badge": "2Y Yield: 4.85% \u00b7 10Y: 5.02%",
+      "summary": "2-Year Treasury sits restrictive at 4.85% (10Y at 5.02%), keeping borrowing costs elevated.",
       "source": "US Treasury Constant Maturity"
     },
     {
@@ -59,10 +59,10 @@
       "name": "Bitcoin Cycle Temperature",
       "status": "Cold",
       "tone": "green",
-      "metric_badge": "Cycle Risk: 0.87/10 \u00b7 Spot: $47,109",
-      "summary": "Cycle score is 0.87/10 at $47,109 (Extreme Fear, F&G 10/100) with recent-buyer cost basis near $59,616.",
+      "metric_badge": "Cycle Risk: 0.92/10 \u00b7 Spot: $49,810",
+      "summary": "Cycle score is 0.92/10 at $49,810 (Extreme Fear, F&G 13/100) with recent-buyer cost basis near $58,414.",
       "source": "On-Chain Cost & Public Spot Flows",
-      "etf_flow_5d_usd": -846276434.0
+      "etf_flow_5d_usd": -726418802.0
     }
   ],
   "sec_insiders": [],
@@ -70,33 +70,33 @@
     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "category": "CRYPTO",
-      "yes_pct": 1.7,
-      "delta_24h_pts": 0.0,
-      "volume_usd_m": 23.38,
+      "yes_pct": 1.8,
+      "delta_24h_pts": 0.1,
+      "volume_usd_m": 23.65,
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
     },
     {
       "question": "Will no Fed rate cuts happen in 2026?",
       "category": "FED",
-      "yes_pct": 99.7,
-      "delta_24h_pts": 0.0,
+      "yes_pct": 99.8,
+      "delta_24h_pts": 0.1,
       "volume_usd_m": 10.33,
       "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026"
     },
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "CRYPTO",
-      "yes_pct": 12.2,
-      "delta_24h_pts": 0.0,
-      "volume_usd_m": 8.51,
+      "yes_pct": 6.6,
+      "delta_24h_pts": -5.7,
+      "volume_usd_m": 8.82,
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
     },
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "CRYPTO",
       "yes_pct": 2.5,
-      "delta_24h_pts": 0.0,
-      "volume_usd_m": 8.14,
+      "delta_24h_pts": -0.4,
+      "volume_usd_m": 8.3,
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
     },
     {
@@ -104,7 +104,7 @@
       "category": "FED",
       "yes_pct": 87.5,
       "delta_24h_pts": 0.0,
-      "volume_usd_m": 6.61,
+      "volume_usd_m": 6.94,
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     },
     {
@@ -112,7 +112,7 @@
       "category": "FED",
       "yes_pct": 11.5,
       "delta_24h_pts": 0.0,
-      "volume_usd_m": 5.51,
+      "volume_usd_m": 5.6,
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     }
   ],
@@ -121,7 +121,7 @@
     "correct": 140,
     "partial": 50,
     "incorrect": 158,
-    "pending": 1185,
+    "pending": 1197,
     "weighted_accuracy_pct": 47.4
   },
   "analyst_leaderboard": [
@@ -197,21 +197,21 @@
     }
   ],
   "raw_metrics": {
-    "us_net_liquidity_t": 5.825,
-    "us_net_liquidity_yoy_pct": 1.62,
-    "global_net_liquidity_t": 24.8065,
-    "global_net_liquidity_yoy_pct": -1.47,
+    "us_net_liquidity_t": 5.8239,
+    "us_net_liquidity_yoy_pct": 1.68,
+    "global_net_liquidity_t": 24.8099,
+    "global_net_liquidity_yoy_pct": -4.23,
     "m2_growth_yoy_pct": 6.43,
     "sahm_rule_pct": 0.0,
-    "hy_spread_pct": 3.57,
+    "hy_spread_pct": 3.58,
     "equity_cap_to_m2": 3.56,
-    "spx_drawdown_pct": -5.63,
-    "treasury_2y_pct": 4.86,
+    "spx_drawdown_pct": -4.96,
+    "treasury_2y_pct": 4.85,
     "treasury_10y_pct": 5.02,
     "yield_curve_10y3m_pct": 0.57,
-    "btc_price_usd": 47109.0,
-    "btc_cycle_risk_10": 0.87,
-    "btc_fear_greed": 10,
-    "btc_sth_cost_basis_usd": 59616.17
+    "btc_price_usd": 49810.0,
+    "btc_cycle_risk_10": 0.92,
+    "btc_fear_greed": 13,
+    "btc_sth_cost_basis_usd": 58413.81
   }
 }
