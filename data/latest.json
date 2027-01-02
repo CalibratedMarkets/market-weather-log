@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 21:40 UTC",
-  "generated_at_iso": "2027-01-01T21:40:03Z",
+  "generated_at": "2027-01-02 08:02 UTC",
+  "generated_at_iso": "2027-01-02T08:02:56Z",
   "brand": {
     "name": "Calibrated Markets",
     "tagline": "Probabilities, not predictions.",
@@ -10,12 +10,12 @@
     "instagram": "https://www.instagram.com/calibratemarkets/"
   },
   "coverage_counts": {
-    "tracked_predictions": 1722,
+    "tracked_predictions": 1731,
     "tracked_analysts": 88,
     "scored_channels": 43,
-    "macro_dossiers": 888,
-    "prediction_markets": 946,
-    "stock_dossiers": 1071
+    "macro_dossiers": 890,
+    "prediction_markets": 1011,
+    "stock_dossiers": 1076
   },
   "gauges": [
     {
@@ -23,9 +23,9 @@
       "name": "Money Flow (US & Global Liquidity)",
       "status": "Drying Up",
       "tone": "red",
-      "metric_badge": "US Net Liq: $5.80T (+2.3%) \u00b7 Global: $24.76T (-4.2%)",
-      "summary": "US Net Liquidity is $5.80T (+2.3% YoY) and Global G5 Liquidity sits at $24.76T (-4.2% YoY), creating headwinds for risk assets.",
-      "source": "FRED / BIS / TradingEconomics"
+      "metric_badge": "US Net Liq: $5.80T (+2.3%) \u00b7 G4 CBs: $17.96T (-7.2%)",
+      "summary": "US Net Liquidity is $5.80T (+2.3% YoY) while G4 central bank balance sheets (Fed/ECB/BOJ/BOE) total $17.96T (-7.2% YoY), creating headwinds for risk assets.",
+      "source": "FRED / ECB / BOJ / BOE Public Releases"
     },
     {
       "id": "recession_risk",
@@ -59,28 +59,100 @@
       "name": "Bitcoin Cycle Temperature",
       "status": "Cold",
       "tone": "green",
-      "metric_badge": "Cycle Risk: 0.91/10 \u00b7 Spot: $49,062",
-      "summary": "Cycle score is 0.91/10 at $49,062 (Extreme Fear, F&G 19/100) with recent-buyer cost basis near $57,201.",
+      "metric_badge": "Cycle Risk: 0.80/10 \u00b7 Spot: $47,165",
+      "summary": "Cycle score is 0.80/10 at $47,165 (Extreme Fear, F&G 12/100) with recent-buyer cost basis near $57,201.",
       "source": "On-Chain Cost & Public Spot Flows",
       "etf_flow_5d_usd": 442109052.0
     }
   ],
   "sec_insiders": [],
+  "recent_sec_insiders": [
+    {
+      "symbol": "BORR",
+      "roles": "3 insiders: Chief Operating Officer, Director",
+      "conviction_score": 93.0,
+      "insider_count": 3,
+      "value_usd": 21857750.0,
+      "value_label": "$21.86M",
+      "detected_at": "2026-12-30",
+      "status": "expired",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=BORR&forms=4"
+    },
+    {
+      "symbol": "PSUS",
+      "roles": "Director",
+      "conviction_score": 72.0,
+      "insider_count": 1,
+      "value_usd": 500016.0,
+      "value_label": "$500K",
+      "detected_at": "2026-12-22",
+      "status": "expired",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=PSUS&forms=4"
+    },
+    {
+      "symbol": "TCPC",
+      "roles": "Beneficial Owner of more than 10% of a Class of Security",
+      "conviction_score": 72.1,
+      "insider_count": 1,
+      "value_usd": 2406859.0,
+      "value_label": "$2.41M",
+      "detected_at": "2026-12-21",
+      "status": "expired",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=TCPC&forms=4"
+    },
+    {
+      "symbol": "NNI",
+      "roles": "Officer, Director and Beneficial Owner",
+      "conviction_score": 74.0,
+      "insider_count": 1,
+      "value_usd": 21480180.0,
+      "value_label": "$21.48M",
+      "detected_at": "2026-12-17",
+      "status": "expired",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=NNI&forms=4"
+    },
+    {
+      "symbol": "UTI",
+      "roles": "Beneficial Owner of more than 10% of a Class of Security, Unknown",
+      "conviction_score": 66.0,
+      "insider_count": 1,
+      "value_usd": 34210086.0,
+      "value_label": "$34.21M",
+      "detected_at": "2026-12-17",
+      "status": "expired",
+      "edgar_url": "https://www.sec.gov/edgar/search/#/q=UTI&forms=4"
+    }
+  ],
+  "pro_teasers": {
+    "btc": "Risk 0.80/10 \u00b7 $47,165 \u00b7 5d ETF: +$442.11M \u00b7 CME AM 3Y%: 1.9%",
+    "macro": "US Liq $5.80T (+2.3%) \u00b7 Sahm 0.00% \u00b7 HY 3.56% \u00b7 UST10Y AM 3Y%: 98.7%",
+    "insiders": "0 active today \u00b7 Latest: BORR (3 insiders, $21.86M, 2026-12-30)",
+    "gems": "11 protocols \u00b7 $3.26B/yr fees \u00b7 $1.07B/yr rev",
+    "gems_top": "UNI ($910.32M/yr), AAVE ($591.98M/yr), LDO ($540.45M/yr)"
+  },
   "polymarket_markets": [
     {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "category": "FED",
-      "yes_pct": 91.5,
-      "delta_24h_pts": 1.0,
-      "volume_usd_m": 9.91,
+      "yes_pct": 90.5,
+      "delta_24h_pts": -1.0,
+      "volume_usd_m": 9.99,
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "category": "FED",
       "yes_pct": 7.5,
-      "delta_24h_pts": -1.0,
-      "volume_usd_m": 7.35,
+      "delta_24h_pts": 0.0,
+      "volume_usd_m": 7.59,
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "category": "FED",
+      "yes_pct": 1.2,
+      "delta_24h_pts": 0.1,
+      "volume_usd_m": 5.74,
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     },
     {
@@ -88,24 +160,99 @@
       "category": "CRYPTO",
       "yes_pct": 17.5,
       "delta_24h_pts": 0.0,
-      "volume_usd_m": 1.79,
+      "volume_usd_m": 1.81,
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-      "category": "FED",
-      "yes_pct": 70.5,
-      "delta_24h_pts": 0.5,
-      "volume_usd_m": 0.57,
-      "url": "https://polymarket.com/event/fed-decision-in-march-2027"
     },
     {
       "question": "Will Satoshi move any Bitcoin by December 31, 2027?",
       "category": "CRYPTO",
-      "yes_pct": 26.5,
+      "yes_pct": 25.5,
       "delta_24h_pts": 0.5,
       "volume_usd_m": 0.56,
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
+    }
+  ],
+  "cftc_highlights": [
+    {
+      "asset": "BTC",
+      "report_date": "2026-12-28",
+      "smart_label": "Asset Managers",
+      "smart_pct": 1.9,
+      "fast_label": "Leveraged Funds",
+      "fast_pct": 92.3,
+      "regime": "Double Extreme Deleveraging"
+    },
+    {
+      "asset": "COPPER",
+      "report_date": "2026-12-28",
+      "smart_label": "Managed Money",
+      "smart_pct": 32.7,
+      "fast_label": "Commercial Insiders",
+      "fast_pct": 96.8,
+      "regime": "Neutral"
+    },
+    {
+      "asset": "ETH",
+      "report_date": "2026-12-28",
+      "smart_label": "Asset Managers",
+      "smart_pct": 3.2,
+      "fast_label": "Leveraged Funds",
+      "fast_pct": 78.2,
+      "regime": "Institutional Washed Out"
+    },
+    {
+      "asset": "GOLD",
+      "report_date": "2026-12-28",
+      "smart_label": "Managed Money",
+      "smart_pct": 43.6,
+      "fast_label": "Commercial Insiders",
+      "fast_pct": 100.0,
+      "regime": "Commercial Low Short Bullish"
+    },
+    {
+      "asset": "NDX",
+      "report_date": "2026-12-28",
+      "smart_label": "Asset Managers",
+      "smart_pct": 71.8,
+      "fast_label": "Leveraged Funds",
+      "fast_pct": 79.5,
+      "regime": "Neutral"
+    },
+    {
+      "asset": "OIL",
+      "report_date": "2026-12-28",
+      "smart_label": "Managed Money",
+      "smart_pct": 7.1,
+      "fast_label": "Commercial Insiders",
+      "fast_pct": 99.4,
+      "regime": "Commercial Low Short Bullish"
+    },
+    {
+      "asset": "SILVER",
+      "report_date": "2026-12-28",
+      "smart_label": "Managed Money",
+      "smart_pct": 1.9,
+      "fast_label": "Commercial Insiders",
+      "fast_pct": 100.0,
+      "regime": "Commercial Low Short Bullish"
+    },
+    {
+      "asset": "SPX",
+      "report_date": "2026-12-28",
+      "smart_label": "Asset Managers",
+      "smart_pct": 94.2,
+      "fast_label": "Leveraged Funds",
+      "fast_pct": 4.5,
+      "regime": "Institutional Crowded Long"
+    },
+    {
+      "asset": "UST10Y",
+      "report_date": "2026-12-28",
+      "smart_label": "Asset Managers",
+      "smart_pct": 98.7,
+      "fast_label": "Leveraged Funds",
+      "fast_pct": 8.3,
+      "regime": "Institutional Long Vs Hf Short"
     }
   ],
   "receipts_summary": {
@@ -113,7 +260,7 @@
     "correct": 223,
     "partial": 70,
     "incorrect": 223,
-    "pending": 1177,
+    "pending": 1186,
     "weighted_accuracy_pct": 50.0
   },
   "analyst_leaderboard": [
@@ -186,13 +333,1324 @@
       "resolved_calls": 7,
       "correct_calls": 3,
       "accuracy_pct": 42.9
+    },
+    {
+      "channel": "@cryptocrewuniversity",
+      "slug": "cryptocrewuniversity",
+      "resolved_calls": 7,
+      "correct_calls": 0,
+      "accuracy_pct": 28.6
+    },
+    {
+      "channel": "@thoughtfulmoney",
+      "slug": "thoughtfulmoney",
+      "resolved_calls": 6,
+      "correct_calls": 3,
+      "accuracy_pct": 58.3
+    },
+    {
+      "channel": "@dividendtalks",
+      "slug": "dividendtalks",
+      "resolved_calls": 5,
+      "correct_calls": 5,
+      "accuracy_pct": 100.0
+    },
+    {
+      "channel": "@financialeducation",
+      "slug": "financialeducation",
+      "resolved_calls": 5,
+      "correct_calls": 2,
+      "accuracy_pct": 50.0
+    },
+    {
+      "channel": "@spotgamma",
+      "slug": "spotgamma",
+      "resolved_calls": 5,
+      "correct_calls": 1,
+      "accuracy_pct": 40.0
     }
   ],
+  "channel_recent_calls": {
+    "verifiedinvesting": [
+      {
+        "asset": "ETH",
+        "direction": "Bearish",
+        "call": "If downside continues, ETH could flush to $1,500, a key buy zone.",
+        "target_price": 1500.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 10.7,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "SUI",
+        "direction": "Bearish",
+        "call": "Buyers step in below $0.60, a key pivot support from September.",
+        "target_price": 0.6,
+        "outcome": "CORRECT",
+        "pnl_pct": 23.5,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "XRP",
+        "direction": "Bearish",
+        "call": "Under $0.70 enters a 2.5-year consolidation zone and would be a high-conviction buy.",
+        "target_price": 0.7,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.1,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "HYPE",
+        "direction": "Bearish",
+        "call": "A confirmed head-and-shoulders neckline break projects a measured move to $20.",
+        "target_price": 20.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -372.5,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (current)",
+        "target_price": 62000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 23.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "SILVER",
+        "direction": "Bearish",
+        "call": "If silver stays in the lower half of the 2008 parallel channel, it could flush to 33-32 before a durable bottom.",
+        "target_price": 33.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 10.8,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "SILVER",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (multi-year / before long-term bounce)",
+        "target_price": 32.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 10.8,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Buying interest expected at $49k-$50k historical support; would be surprised if significantly below $49k.",
+        "target_price": 50000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.9,
+        "date": "2026-12-04"
+      },
+      {
+        "asset": "SOL",
+        "direction": "Bullish",
+        "call": "2023 rejection zone at $67 is next upside target; short opportunity there.",
+        "target_price": 67.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 8.1,
+        "date": "2026-12-18"
+      },
+      {
+        "asset": "ADA",
+        "direction": "Bullish",
+        "call": "June 2023 level near $0.139 as next target.",
+        "target_price": 0.139,
+        "outcome": "INCORRECT",
+        "pnl_pct": 1.8,
+        "date": "2026-12-18"
+      },
+      {
+        "asset": "XRP",
+        "direction": "Bullish",
+        "call": "October 8 trendline target $0.85; potential 7.5 cent pump.",
+        "target_price": 0.85,
+        "outcome": "INCORRECT",
+        "pnl_pct": -2.6,
+        "date": "2026-12-18"
+      },
+      {
+        "asset": "ENA",
+        "direction": "Bullish",
+        "call": "After Tether partnership pump, next target $0.135 but expect sharp rejection.",
+        "target_price": 0.135,
+        "outcome": "CORRECT",
+        "pnl_pct": 6.9,
+        "date": "2026-12-18"
+      }
+    ],
+    "intothecryptoverse": [
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "BTC final cycle low ~$50K (midterm year avg 45% below yearly open), most likely October 2026",
+        "target_price": 50000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-06-06"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin projected to stay below fair value for the remainder of 2026, with new bull market emerging around 2027-2028",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-03"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Neutral",
+        "call": "Bitcoin to stay below fair value for remainder of 2026 with sluggish market; new bull market may emerge 2027-2028",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-03"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin in a bearish phase with potential lows by late 2026; long-term investment strategy advised",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Market is in a bearish phase with potential lows expected by late 2026; advises DCA in second half of year",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Neutral",
+        "call": "Bitcoin showing signs of a brief counter-trend rally typical for mid-term years, but historical patterns suggest pullbacks may follow; DCA i",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Market currently in bearish phase, potential lows expected by late 2026; avoid trying to time market, encourage long-term investment strateg",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Market currently in a bearish phase for Bitcoin with potential lows expected by late 2026. Advises against timing the market and encourages ",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Market in bearish phase with potential lows expected by late 2026; advises against market timing, recommends long-term strategy",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin market currently in bearish phase with potential lows expected by late 2026; advises long-term strategy",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "MSFT",
+        "direction": "Bearish",
+        "call": "Microsoft may present better entry points later in 2026 as market remains cautious",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -17.8,
+        "date": "2026-07-17"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "If BTC fails to bounce and prints a lower high in the next 1-2 weeks, a lower low toward the ~$54K realized price is likely by mid-January; ",
+        "target_price": 54000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.7,
+        "date": "2026-11-16"
+      }
+    ],
+    "paulbarron": [
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin speculated to reach $100K by year-end, driven by bullish sentiment from Robinhood Layer-2 chain launch",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "BTC speculated to reach $100K by year-end driven by Robinhood's Layer-2 chain launch and bullish sentiment",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Robinhood Layer-2 is bullish; BTC speculated to reach $100K by year-end.",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "SOL",
+        "direction": "Bullish",
+        "call": "Solana showing strong growth with record transaction volumes and institutional adoption, potential buy for investors",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -22.3,
+        "date": "2026-07-07"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin speculated to reach $100K by year-end 2026, driven by Robinhood Layer-2 chain launch and bullish sentiment.",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin speculated to reach $100K by year-end 2026 due to Robinhood Layer-2 launch and bullish crypto sentiment",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "ETH",
+        "direction": "Bullish",
+        "call": "Ethereum recommended for purchase; bullish outlook with potential price increases driven by renewed institutional interest",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -8.7,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "BTC speculated to reach $100K by year-end 2026",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin speculated to reach $100K by year-end, driven by Robinhood Layer-2 launch, stablecoin adoption, and tokenization trends. Bullish sen",
+        "target_price": 100000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin year-end target $90k",
+        "target_price": 90000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-24"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin target $90k year-end",
+        "target_price": 90000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-24"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin to reach $90k by year-end 2026",
+        "target_price": 90000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-24"
+      }
+    ],
+    "everythingmoney": [
+      {
+        "asset": "INTU",
+        "direction": "Bullish",
+        "call": "DCF midpoint implies ~17% annual return at 11x FCF if conservative growth and 18-24 P/FCF hold.",
+        "target_price": 586.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -20.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "BKNG",
+        "direction": "Bullish",
+        "call": "Online travel leader at 13x FCF with room nights growing; DCF midpoint yields ~64% upside.",
+        "target_price": 270.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -11.9,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "ADBE",
+        "direction": "Bullish",
+        "call": "9x FCF, massive buybacks, and sticky creative suite support DCF midpoint of $700, ~196% upside.",
+        "target_price": 700.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -14.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "INTU",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (10-year DCF bear case)",
+        "target_price": 390.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 20.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "INTU",
+        "direction": "Bullish",
+        "call": "Predicted upside target (10-year DCF bull case)",
+        "target_price": 870.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -20.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "BKNG",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (10-year DCF bear case)",
+        "target_price": 170.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 11.9,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "BKNG",
+        "direction": "Bullish",
+        "call": "Predicted upside target (10-year DCF bull case)",
+        "target_price": 410.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -11.9,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "ADBE",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (10-year DCF bear case)",
+        "target_price": 440.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 14.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "ADBE",
+        "direction": "Bullish",
+        "call": "Predicted upside target (10-year DCF bull case)",
+        "target_price": 1000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -14.3,
+        "date": "2026-11-17"
+      },
+      {
+        "asset": "ADBE",
+        "direction": "Bullish",
+        "call": "Adobe fair value range 400-890 with mid-point 595, implying roughly 23 percent upside from 227; AI disruption fears are overblown",
+        "target_price": 595.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -18.6,
+        "date": "2026-07-30"
+      },
+      {
+        "asset": "META",
+        "direction": "Bullish",
+        "call": "Meta is undervalued after the earnings-driven 11 percent drop; fair value range 540-1,400 with mid-point 850-870",
+        "target_price": 860.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 18.9,
+        "date": "2026-07-27"
+      },
+      {
+        "asset": "MCD",
+        "direction": "Bullish",
+        "call": "If 6% revenue growth, 29% FCF margin and 26x terminal P/E materialize, MCD is worth about $299.",
+        "target_price": 299.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 3.1,
+        "date": "2026-11-16"
+      }
+    ],
+    "david-lin": [
+      {
+        "asset": "SPX",
+        "direction": "Extremely_bearish",
+        "call": "Everything down by year-end 2026. S&P 500 -50% drawdown. Market cap/GDP at 2.5x matches 1929 and 1989 Japan precedents.",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-06-12"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bullish",
+        "call": "Gold $4,000 floor (tested $4,045 June 11). 57% of CBs planning more gold buying = structural floor unlike prior cycles. Silver outperforms n",
+        "target_price": 4000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -16.1,
+        "date": "2026-06-18"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Warning of impending financial crisis with significant declines in both stock market and Bitcoin; Treasury bonds will be the safe haven",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "SP500",
+        "direction": "Bearish",
+        "call": "Impending financial crisis with significant declines in stock market and Bitcoin; Treasury bonds will be the safe haven",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Impending financial crisis with significant declines in both stock market and Bitcoin; Treasury bonds will be the safe haven (not gold)",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "XLE",
+        "direction": "Bullish",
+        "call": "Oil stocks currently undervalued presenting unique opportunities",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 16.1,
+        "date": "2026-07-07"
+      },
+      {
+        "asset": "SPX_BTC",
+        "direction": "Bearish",
+        "call": "Impending financial crisis with significant declines in both stock market and Bitcoin; Treasury bonds seen as safe haven",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Warning of an impending financial crisis with significant declines in both the stock market and Bitcoin. Treasury bonds will be the safe hav",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 21.6,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026)",
+        "target_price": 6600.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -6.1,
+        "date": "2026-11-20"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026)",
+        "target_price": 3500.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -0.7,
+        "date": "2026-11-20"
+      },
+      {
+        "asset": "WTI",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026)",
+        "target_price": 70.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 3.5,
+        "date": "2026-11-20"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin likely falls to balance price upper $30ks before putting in a four-year cycle low.",
+        "target_price": 39000.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 16.9,
+        "date": "2026-11-23"
+      }
+    ],
+    "42macro": [
+      {
+        "asset": "GOLD",
+        "direction": "Bullish",
+        "call": "Gold positioned to benefit from dovish shift in monetary policy; attractive asset for upcoming quarters",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -13.4,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Risk of a 1998-style correction as inflation transitions from peak to sticky, investors should be cautious",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Risk-on macro regime supports Bitcoin and gold from dovish monetary policy shift, but potential Fed tightening later this year creates volat",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -21.6,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "SPY",
+        "direction": "Bearish",
+        "call": "Risk of a 1998-style correction as markets transition from peak inflation to sticky inflation",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.3,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bullish",
+        "call": "Secularly bullish on equities, crypto, and gold; sees equity market as a long-term hold despite higher long-end yields.",
+        "target_price": 0.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -5.3,
+        "date": "2026-12-31"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bullish",
+        "call": "Remains fundamentally bullish on risk assets, forecasting a productivity boom",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -4.5,
+        "date": "2026-12-03"
+      },
+      {
+        "asset": "SP500",
+        "direction": "Bearish",
+        "call": "Retail margin debt has flashed a warning last seen before major secular bear markets; the equity rebound is a tradable low rather than a dur",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.6,
+        "date": "2026-07-31"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Current macro regime is risk-on; Bitcoin and Gold positioned to benefit from dovish Fed shift in upcoming quarters.",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 29.1,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "SPY",
+        "direction": "Bearish",
+        "call": "Risk of a 1998-style correction as inflation transitions from peak to sticky inflation; investors should be cautious",
+        "target_price": 0.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -4.1,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Risk-on macro regime; Bitcoin positioned to benefit from dovish shift in monetary policy",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 30.6,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bullish",
+        "call": "Gold positioned to benefit from dovish shift in monetary policy in upcoming quarters",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -2.3,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Macro environment bullish for Bitcoin despite potential Q2 earnings season volatility",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 32.3,
+        "date": "2026-07-07"
+      }
+    ],
+    "coinbureau": [
+      {
+        "asset": "LINK",
+        "direction": "Neutral",
+        "call": "Chainlink experiencing significant institutional interest but token price has not yet reflected this reality",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 0.0,
+        "date": "2026-07-11"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Bitcoin displaying weekly bullish divergence similar to prior cycle bottoms, expecting potential rebound",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -19.2,
+        "date": "2026-12-31"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Ahead of the historically bearish month of August, BTC faces a likely break below 63,500 with further decline; potential bottom around Septe",
+        "target_price": 63500.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -23.3,
+        "date": "2026-07-31"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin needs one more flush to $40,000-52,000 before bottoming; classic capitulation signals haven't fired yet",
+        "target_price": 46000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -39.3,
+        "date": "2026-06-29"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Neutral",
+        "call": "New Bitcoin ETFs by Franklin Templeton and BlackRock could signal structural shift, but current conditions bearish with extreme retail fear",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -30.9,
+        "date": "2026-07-06"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "The July bounce is a bull trap; a final drop to 49,000 is expected in August-September based on seasonality and support-step breakdown; wait",
+        "target_price": 49000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -29.4,
+        "date": "2026-07-30"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin showing severe weakness with support lost and bearish momentum building; expects further downside.",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -20.4,
+        "date": "2026-09-15"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin showing severe weakness with support lost; bearish momentum building and further downside expected.",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -24.6,
+        "date": "2026-09-14"
+      },
+      {
+        "asset": "OIL",
+        "direction": "Bearish",
+        "call": "Iran situation creating uncertainty in the oil market",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -33.2,
+        "date": "2026-07-09"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin at pivotal $60K level; investors should remain cautious amid Iran uncertainty",
+        "target_price": 60000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": 0.1,
+        "date": "2026-07-09"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bullish",
+        "call": "Clarity Act passage before August 7 recess would spark sustained bull market; market pricing odds ~40% below reality leaving significant ups",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 0.0,
+        "date": "2026-07-21"
+      },
+      {
+        "asset": "ETH",
+        "direction": "Neutral",
+        "call": "Ethereum to push toward 2,000 short-term but faces strong resistance; take profit near 2,000 and wait for a deeper dip to 1,100 for long-ter",
+        "target_price": 2000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 0.0,
+        "date": "2026-07-30"
+      }
+    ],
+    "macrovoices": [
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Monday's 300-point rally faded; if 6,900 fails, downside opens to 6,400-6,500 March lows.",
+        "target_price": 6450.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": null,
+        "date": "2026-11-25"
+      },
+      {
+        "asset": "DXY",
+        "direction": "Bullish",
+        "call": "Dollar bull trend intact across all majors; extension toward 105 plausible given funding stresses.",
+        "target_price": 105.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.1,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "DXY",
+        "direction": "Bullish",
+        "call": "Predicted upside target (1-4 weeks)",
+        "target_price": 105.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.1,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bearish",
+        "call": "Accelerated selling and implied volatility spike suggest dip to 3,300 support before durable low.",
+        "target_price": 3300.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -5.2,
+        "date": "2026-11-25"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "S&P 500 remains in distribution below 50-day MA; washout to 7000-7200 possible before year-end bounce.",
+        "target_price": 7000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -0.0,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "COPPER",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (1-2 Weeks)",
+        "target_price": 5.25,
+        "outcome": "INCORRECT",
+        "pnl_pct": 1.8,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "WTI",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (1-2 Weeks)",
+        "target_price": 79.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -1.3,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Distribution cycle remains intact; 5% downside to 7,000-7,200 January highs/Fibonacci zone likely before any durable low.",
+        "target_price": 7000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -3.1,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bearish",
+        "call": "Gold still under distribution; likely tests $3,600 50% retracement of 2025 bull market before bottoming",
+        "target_price": 3600.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -3.0,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "COPPER",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (1-2 Weeks)",
+        "target_price": 5.25,
+        "outcome": "INCORRECT",
+        "pnl_pct": 1.8,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "WTI",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (1-2 Weeks)",
+        "target_price": 78.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -2.4,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "WTI",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (1-2 weeks)",
+        "target_price": 79.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -2.4,
+        "date": "2026-11-19"
+      }
+    ],
+    "svencarlin": [
+      {
+        "asset": "GPN",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Long-Term)",
+        "target_price": 45.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 5.1,
+        "date": "2026-11-16"
+      },
+      {
+        "asset": "GPN",
+        "direction": "Bearish",
+        "call": "Predicted upside target (Long-Term)",
+        "target_price": 60.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 5.1,
+        "date": "2026-11-16"
+      },
+      {
+        "asset": "STLA",
+        "direction": "Bullish",
+        "call": "Predicted upside target (short-term speculative rebound)",
+        "target_price": 5.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -4.3,
+        "date": "2026-12-07"
+      },
+      {
+        "asset": "GRAB",
+        "direction": "Bullish",
+        "call": "Grab is a potential value play trading at $11B vs a $40B estimated intrinsic value.",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -3.8,
+        "date": "2026-12-18"
+      },
+      {
+        "asset": "VICI",
+        "direction": "Bullish",
+        "call": "Positive on VICI Properties as a 7% yield, medium-risk income play.",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": -2.0,
+        "date": "2026-12-11"
+      },
+      {
+        "asset": "LULU",
+        "direction": "Bullish",
+        "call": "Lululemon is a compelling buy at current levels",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.5,
+        "date": "2026-12-04"
+      },
+      {
+        "asset": "GRAB",
+        "direction": "Bullish",
+        "call": "Grab (GRAB) is a potential value play: trading at $11B vs $40B intrinsic estimate.",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 5.2,
+        "date": "2026-10-18"
+      }
+    ],
+    "josephhogue": [
+      {
+        "asset": "MU",
+        "direction": "Bullish",
+        "call": "Micron is a compelling buy due to massive earnings growth 75% profit margins and cheap valuation - the only stock he is buying now",
+        "target_price": 0.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -3.9,
+        "date": "2026-07-24"
+      },
+      {
+        "asset": "MU",
+        "direction": "Bullish",
+        "call": "The recent stock dip is a fake crash driven by fear not fundamentals; Micron, Robinhood and Fortinet are core buys with Nvidia and Broadcom ",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 7.5,
+        "date": "2026-07-31"
+      },
+      {
+        "asset": "GRAB",
+        "direction": "Bullish",
+        "call": "Grab is a penny stock with potential to become leading super app in Southeast Asia; attractive investment opportunity ahead of earnings",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -11.4,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "GRAB",
+        "direction": "Bullish",
+        "call": "Grab is a penny stock with potential to become a leading Southeast Asian super app; attractive investment ahead of upcoming earnings report",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -7.9,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "GRAB",
+        "direction": "Bullish",
+        "call": "Grab is a penny stock with potential to become a leading super app in Southeast Asia. Strong revenue growth and bullish analyst outlook pres",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -7.9,
+        "date": "2026-07-10"
+      },
+      {
+        "asset": "HACK",
+        "direction": "Bullish",
+        "call": "Extremely bullish on cybersecurity stocks due to AI-powered cyber threats",
+        "target_price": 75.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -6.0,
+        "date": "2026-09-05"
+      },
+      {
+        "asset": "NKE",
+        "direction": "Bullish",
+        "call": "Nike earnings on June 30 could be a positive surprise; stock down 36% YTD with worst already priced in at 20%+ valuation discount",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": null,
+        "date": "2026-06-29"
+      }
+    ],
+    "cryptocrewuniversity": [
+      {
+        "asset": "ETH",
+        "direction": "Bearish",
+        "call": "Ethereum's first break of key six-year trend line is a severe bearish signal.",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -27.7,
+        "date": "2026-09-15"
+      },
+      {
+        "asset": "ETH",
+        "direction": "Bearish",
+        "call": "Ethereum's break of a key six-year trend line is severe; expect continued decline.",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -33.3,
+        "date": "2026-09-13"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "BTC bear target $45K if bear flag #2 fully breaks",
+        "target_price": 45000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -19.3,
+        "date": "2026-06-03"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin is at a critical breaking point with potential for a significant downward move.",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 0.0,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin at critical breaking point with potential for significant downward move",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 0.0,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin is at a critical breaking point with potential for a significant downward move; monitor stochastic RSI",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": -0.0,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "BTC",
+        "direction": "Bearish",
+        "call": "Bitcoin is at a critical breaking point with potential for a significant downward move. Emphasizes monitoring stochastic RSI and advises cau",
+        "target_price": null,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": null,
+        "date": "2026-07-08"
+      }
+    ],
+    "thoughtfulmoney": [
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026/Q1 2027)",
+        "target_price": 7000.0,
+        "outcome": "CORRECT",
+        "pnl_pct": -2.2,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "NDX",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026/Q1 2027)",
+        "target_price": 26000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -0.2,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "GOLD",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (Q4 2026)",
+        "target_price": 3800.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 1.8,
+        "date": "2026-11-19"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bullish",
+        "call": "Oversold conditions and year-end rebalancing support a rally above current levels by year-end.",
+        "target_price": 7380.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 0.5,
+        "date": "2026-11-28"
+      },
+      {
+        "asset": "NDX",
+        "direction": "Bullish",
+        "call": "Double bottom confirmed above 27,200 with measuring objective 29,000; bearish if 26,500 fails.",
+        "target_price": 29000.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -2.3,
+        "date": "2026-12-06"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "If S&P fails to reclaim 200-DMA (~7380) by Dec 16, historical pattern suggests ~7% further decline.",
+        "target_price": 6786.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 5.5,
+        "date": "2026-11-28"
+      }
+    ],
+    "dividendtalks": [
+      {
+        "asset": "NVDA",
+        "direction": "Bullish",
+        "call": "NVIDIA is a buying opportunity after semiconductor sell-off with strong growth prospects",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 14.8,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "NVDA",
+        "direction": "Bullish",
+        "call": "Recent semiconductor sell-off created buying opportunity for NVIDIA; strong growth prospects despite volatility",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 13.2,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "AMD",
+        "direction": "Bullish",
+        "call": "Recent semiconductor sell-off created buying opportunity for AMD; strong growth prospects despite volatility",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 16.6,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "NVDA",
+        "direction": "Bullish",
+        "call": "Semiconductor sell-off created potential buying opportunity for NVIDIA. Strong growth prospects despite volatility.",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 13.2,
+        "date": "2026-07-08"
+      },
+      {
+        "asset": "AMD",
+        "direction": "Bullish",
+        "call": "AMD is a buying opportunity after semiconductor sell-off, with strong growth prospects despite market volatility.",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 16.6,
+        "date": "2026-07-08"
+      }
+    ],
+    "financialeducation": [
+      {
+        "asset": "NFLX",
+        "direction": "Bullish",
+        "call": "Netflix is an easy buy based on execution and valuation",
+        "target_price": 0.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -9.6,
+        "date": "2026-07-21"
+      },
+      {
+        "asset": "CELH",
+        "direction": "Bullish",
+        "call": "Celsius Holdings expected to make significant gains, potentially doubling in value soon",
+        "target_price": null,
+        "outcome": "INCORRECT",
+        "pnl_pct": -17.4,
+        "date": "2026-07-02"
+      },
+      {
+        "asset": "AMD",
+        "direction": "Bullish",
+        "call": "AMD to move to all-time highs within six trading days and trade above 700 within 60 days, driven by strong guidance and AI tailwinds",
+        "target_price": 700.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 31.5,
+        "date": "2026-07-28"
+      },
+      {
+        "asset": "NFLX",
+        "direction": "Bullish",
+        "call": "Netflix is an easy buy based on execution and valuation; most bullish pick",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 13.9,
+        "date": "2026-07-21"
+      },
+      {
+        "asset": "TSLA",
+        "direction": "Bearish",
+        "call": "Bearish on Tesla with warning of further downside; avoid hope-based investments",
+        "target_price": null,
+        "outcome": "CORRECT",
+        "pnl_pct": 2.9,
+        "date": "2026-07-21"
+      }
+    ],
+    "spotgamma": [
+      {
+        "asset": "NVDA",
+        "direction": "Bearish",
+        "call": "NVDA expected to stay below $180 and potentially drop to $150 as positive gamma decreases and options flow bearish.",
+        "target_price": 150.0,
+        "outcome": "CORRECT",
+        "pnl_pct": 24.9,
+        "date": "2026-12-16"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "If outages/Iran trigger and SPX loses 7300 with no gamma support, the next major magnet is 7000.",
+        "target_price": 7000.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 4.5,
+        "date": "2026-11-28"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bearish",
+        "call": "Predicted low / capitulation zone (10 days (by 2026-11-29))",
+        "target_price": 7180.0,
+        "outcome": "PARTIALLY_CORRECT",
+        "pnl_pct": 2.4,
+        "date": "2026-11-28"
+      },
+      {
+        "asset": "SPX",
+        "direction": "Bullish",
+        "call": "Holiday vol crush, negative gamma, and put-heavy OPEX removal can squeeze SPX from 7400 toward 7700 by Nov 30.",
+        "target_price": 7700.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -1.4,
+        "date": "2026-11-28"
+      },
+      {
+        "asset": "CRWV",
+        "direction": "Bullish",
+        "call": "Predicted upside target (2025-11-20 OPEX)",
+        "target_price": 60.0,
+        "outcome": "INCORRECT",
+        "pnl_pct": -10.2,
+        "date": "2026-11-19"
+      }
+    ]
+  },
   "raw_metrics": {
     "us_net_liquidity_t": 5.8032,
     "us_net_liquidity_yoy_pct": 2.28,
-    "global_net_liquidity_t": 24.7555,
-    "global_net_liquidity_yoy_pct": -4.24,
+    "g4_cb_assets_t": 17.9597,
+    "g4_cb_assets_yoy_pct": -7.2,
+    "fed_assets_t": 6.7506,
+    "fed_assets_yoy_pct": 2.57,
     "m2_growth_yoy_pct": 6.43,
     "sahm_rule_pct": 0.0,
     "hy_spread_pct": 3.56,
@@ -201,9 +1659,10 @@
     "treasury_2y_pct": 4.83,
     "treasury_10y_pct": 5.06,
     "yield_curve_10y3m_pct": 0.75,
-    "btc_price_usd": 49062.0,
-    "btc_cycle_risk_10": 0.91,
-    "btc_fear_greed": 19,
-    "btc_sth_cost_basis_usd": 57201.33
+    "btc_price_usd": 47165.0,
+    "btc_cycle_risk_10": 0.8,
+    "btc_fear_greed": 12,
+    "btc_sth_cost_basis_usd": 57201.33,
+    "btc_etf_flow_5d_usd": 442109052.0
   }
 }
